@@ -1,4 +1,17 @@
 - commits:
+    - subject: Update ubuntu:26.04 Docker digest to 2431ef4
+      hash: 0796847fab7e8055a3a75064a6fee8980847b59f
+      body: |
+        Update ubuntu
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested: []
+  version: 5.0.1
+  title: ""
+  date: 2026-12-02T06:27:24.460Z
+- commits:
     - subject: Proxy the /device_types/v1 results from balena-cloud.com
       hash: b92ea8cfd3ded50077cf1905d58507078cbd5646
       body: ""
