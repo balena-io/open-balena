@@ -1,4 +1,17 @@
 - commits:
+    - subject: Update redis:8.10-alpine Docker digest to 7958cfb
+      hash: a0b947e93011bb834507729be79d7ae4c8c63e48
+      body: |
+        Update redis
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested: []
+  version: 5.0.2
+  title: ""
+  date: 2026-12-03T22:42:40.860Z
+- commits:
     - subject: Update ubuntu:26.04 Docker digest to 2431ef4
       hash: 0796847fab7e8055a3a75064a6fee8980847b59f
       body: |
