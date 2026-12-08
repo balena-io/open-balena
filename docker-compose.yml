@@ -256,7 +256,7 @@ services:
   # https://github.com/cloudflare/cfssl/blob/master/doc/api/intro.txt
   balena-ca:
     <<: *base-service
-    image: balena/ca-private:0.0.35@sha256:6866d8b6677e44bc4c7356d521bcca85a2c85f4fe1d82dbee0d0dfe9d1449c18
+    image: balena/ca-private:0.0.36@sha256:b2326dd8414bb48083a1534e00c44456942c1db15abcae2fb85339aa38660934
     volumes:
       - pki-data:/pki
       - certs-data:/certs
