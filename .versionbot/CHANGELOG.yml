@@ -1,4 +1,17 @@
 - commits:
+    - subject: Update redis:8.10-alpine Docker digest to 8685dec
+      hash: 472d6557b29c22577b2f095d4f8ead33b142381f
+      body: |
+        Update redis
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested: []
+  version: 5.0.5
+  title: ""
+  date: 2026-12-08T13:27:29.898Z
+- commits:
     - subject: Update balena-io-examples/setup-balena-action action to v0.1.46
       hash: 6cd27bdb531c2dcde91054fcfc829ba322659f00
       body: |
