@@ -1,4 +1,17 @@
 - commits:
+    - subject: Update balena-io-examples/setup-balena-action action to v0.1.46
+      hash: 6cd27bdb531c2dcde91054fcfc829ba322659f00
+      body: |
+        Update balena-io-examples/setup-balena-action from 0.1.13 to 0.1.46
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested: []
+  version: 5.0.4
+  title: ""
+  date: 2026-12-08T12:49:31.953Z
+- commits:
     - subject: Update ubuntu:26.04 Docker digest to a8417de
       hash: 6f1d31cb395bb494d7e07561ff8ee6479327de9e
       body: |
