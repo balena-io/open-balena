@@ -1,4 +1,17 @@
 - commits:
+    - subject: Update balena/ca-private Docker tag to v0.0.36
+      hash: 1a2d80f29b9d6a9a26d82a88b48b2221c47bb3d7
+      body: |
+        Update balena/ca-private from 0.0.35 to 0.0.36
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested: []
+  version: 5.0.6
+  title: ""
+  date: 2026-12-10T17:18:06.535Z
+- commits:
     - subject: Update redis:8.10-alpine Docker digest to 8685dec
       hash: 472d6557b29c22577b2f095d4f8ead33b142381f
       body: |
