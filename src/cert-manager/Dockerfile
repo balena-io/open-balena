@@ -1,4 +1,4 @@
 # https://github.com/balena-io/cert-manager
-FROM balena/cert-manager:0.5.5@sha256:022948744661a1a39c4a8ece1b63451899b66d82b7c36cfe3afe096a8399a54f
+FROM balena/cert-manager:0.5.9@sha256:e0899d666b9c02b5f1fdbe27b4b549f7335cff570422b2670e4b06745bdbf6c9
 
 COPY *.json /opt/
