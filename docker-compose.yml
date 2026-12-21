@@ -76,7 +76,7 @@ services:
       *with-default-privileges,
       *with-default-volumes,
     ]
-    image: balena/open-balena-api:52.2.3@sha256:f8859139063f122e43a40e03bbfcd12d273dd65933d69c6b7f8be8d0d1123397
+    image: balena/open-balena-api:build-ebc5f83a34b37eede55d260f07f597aa45887986
     depends_on:
       - db
       - redis
