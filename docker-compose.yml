@@ -62,9 +62,11 @@ x-network-privileges-trait: &with-network-privileges
 
 x-base-service-definition: &base-service
   restart: unless-stopped
-  # for docker-compose only, no effect on balenaCloud
+  # Optional, so CI pushes work without one; a local balena push adds its
+  # variables to the release
   env_file:
-    - .env
+    - path: .env
+      required: false
   tty: true # send syastemd logs from containers to stdout
 
 services:
