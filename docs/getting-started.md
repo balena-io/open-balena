@@ -135,7 +135,7 @@ steps below for your specific local machine platform after manually copying it a
 #### Linux:
 
 ```bash
-sudo cp ca.pem /usr/local/share/ca-certificates/
+sudo cp ca.pem /usr/local/share/ca-certificates/ca.crt
 sudo update-ca-certificates
 sudo systemctl restart docker
 ```
